@@ -1,7 +1,3 @@
-새롭게 구조화된 자동차 제어 코드에서 모든 주석을 제거했습니다.
-
-🏎️ 주석이 제거된 라즈베리 파이 자동차 제어 코드
-Python
 
 import threading
 import serial
